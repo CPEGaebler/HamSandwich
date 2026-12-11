@@ -244,6 +244,12 @@ void MadcapPlayer(void)
 	player.var[VAR_TIP+0]=0;
 	player.var[VAR_TIP+TIP_ENDING-1]=0;	// let the ending message come up to warn you again
 
+	//AA achievement variables go here because it would be annoying to put them all in the ugly if statement
+	player.var[VAA_ENERGYTIME] = 0;
+	player.var[VAA_ENERGYMP] = 0;
+	player.var[VAA_ENERGYACH] = 0;
+	player.var[VAA_PLAGUERAT] = 0;
+
 	player.talentLevel[TLT_GLADIATOR]=255;
 	player.talentPts[TLT_GLADIATOR]=0;
 
