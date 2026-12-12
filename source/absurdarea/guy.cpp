@@ -2006,6 +2006,13 @@ byte Guy::GetShot(int dx,int dy,word damage,Map *map,world_t *world)
 		if(HeatShieldOn() && meleeAttacker!=NULL)
 		{
 			meleeAttacker->GetShot(0,0,(word)(SpecificSkillVal(0,SKILL_HEATSHIELD)*SpellDamageBoost(SC_FIRE)/100.0f),map,world);
+			if (meleeAttacker->hp==0)
+			{
+				if (player.var[VAA_HEATSHKILL]<255)
+					player.var[VAA_HEATSHKILL]++;
+				if (player.var[VAA_HEATSHKILL]>=100)
+					AchieveNow(50);
+			}
 		}
 		if(player.parka.magic==EM_THORNY2)
 		{

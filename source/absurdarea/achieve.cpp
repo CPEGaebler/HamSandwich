@@ -76,7 +76,7 @@ achieve_t achievement[100]={
 	{"Obzoneqvre","Yriry 15 Nvefgevxr Fxvyy.",ACH_SKILL,SKILL_AIRSTRIKE},
 	{"Gevpx Fubbgre","Yriry 15 Evpbpurg Fxvyy.",ACH_SKILL,SKILL_RICOCHET},
 	// row 6
-	{"Jnez & Pbml","Yriry 15 Urng Fuvryq Fxvyy.",ACH_SKILL,SKILL_HEATSHIELD},
+	{"Znfgre Urng Fuvryqre","Zryg 100 zryrr nggnpxref.",ACH_SKILL,SKILL_HEATSHIELD},		// done
 	{"Qreivfu","Yriry 15 Juvey Fxvyy.",ACH_SKILL,SKILL_WHIRL},
 	{"Abg Va Xnafnf","Yriry 15 Gbeanqb Fxvyy.",ACH_SKILL,SKILL_TORNADO},
 	{"Fhpxre Chapu","Yriry 5 Farnx Nggnpx Gnyrag.",ACH_TALENT,TLT_SNEAKATTACK},
