@@ -1909,7 +1909,11 @@ byte Guy::GetShot(int dx,int dy,word damage,Map *map,world_t *world)
 		return 1;
 
 	if(type==player.monsType && player.invinc)
+	{
+		if (meleeAttacker==NULL || meleeAttacker->type!=MONS_CARAVAN) // caravans excluded because they attack every frame
+			DodgedAttack(damage);
 		return 0; // invincible when shielded
+	}
 
 	if(MonsterFlags(type)&MF_INVINCIBLE)
 	{
@@ -1958,6 +1962,8 @@ byte Guy::GetShot(int dx,int dy,word damage,Map *map,world_t *world)
 		{
 			if(player.invinc<5)
 				player.invinc=5;
+			player.var[VAA_IFRAMEWHY]=1;
+			DodgedAttack(damage);
 			// add dodge sound and effects here
 			MakeSound(SND_DODGE,x,y,SND_CUTOFF|SND_RANDOM,600);
 			TalentPoint(TLT_FINESSE,1);
@@ -1986,6 +1992,8 @@ byte Guy::GetShot(int dx,int dy,word damage,Map *map,world_t *world)
 		{
 			if(player.invinc<5)
 				player.invinc=5;
+			player.var[VAA_IFRAMEWHY]=1;
+			DodgedAttack(damage);
 			MakeSound(SND_PARRY,x,y,SND_CUTOFF|SND_RANDOM,600);
 			TalentPoint(TLT_FINESSE,1);
 			if(meleeAttacker!=NULL)
@@ -2213,7 +2221,11 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 		return;	// shouldn't have a type 0 guy at all
 
 	if(type==player.monsType && player.invinc)
+	{
+		if (meleeAttacker==NULL || meleeAttacker->type!=MONS_CARAVAN) // caravans excluded because they attack every frame
+			DodgedAttack(damage);
 		return; // invincible when shielded
+	}
 
 	if(team==EVIL && player.amulet.magic==EM_SUNANGEL && (bulletHittingType==BLT_BURNFLAME2 || bulletHittingType==BLT_FLAMEB2 || bulletHittingType==BLT_FLAME2))
 		damage*=2;	// double flame damage!
@@ -2629,8 +2641,12 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 		TalentPoint(TLT_STONESKIN,(word)damage);
 		SetPlayerHP(hp);
 		player.invinc=5;
+		player.var[VAA_IFRAMEWHY]=0;
 		if(player.amulet.magic==EM_GUARDIAN)
+		{
 			player.invinc=15;
+			player.var[VAA_IFRAMEWHY]=2;
+		}
 
 		if(player.spclMove!=SM_WHIRL)
 			player.spclMove=0;

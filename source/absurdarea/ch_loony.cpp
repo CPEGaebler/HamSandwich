@@ -539,6 +539,7 @@ void CastSpell(Guy *me)
 		case SKILL_RESTORE:
 			HealGoodguy((word)(SpecificSkillVal(0,SKILL_RESTORE)*SpellDamageBoost(SC_ICE)/100.0f));
 			player.invinc=(word)SpecificSkillVal(1,SKILL_RESTORE);
+			player.var[VAA_IFRAMEWHY]=2;
 			me->poison=0;
 			me->frozen=0;
 			me->ignited=0;
@@ -974,6 +975,8 @@ void LoonyControlCommon(Guy *me,mapTile_t *mapTile,world_t *world)
 
 	if(player.invinc)
 		player.invinc--;
+	if(!player.invinc)
+		player.var[VAA_IFRAMEWHY]=0;
 
 	if(player.pushPower)
 		player.pushPower--;
@@ -1192,7 +1195,10 @@ void LoonyControlMe(Guy *me,mapTile_t *mapTile,world_t *world)
 	if(player.parka.magic==EM_IMAGINARY && (rand()%100)<4)
 	{
 		if(player.invinc<5)
+		{
 			player.invinc=5;
+			player.var[VAA_IFRAMEWHY]=0;
+		}
 	}
 	if(player.amulet.magic==EM_SP && (rand()%100)<10)
 	{

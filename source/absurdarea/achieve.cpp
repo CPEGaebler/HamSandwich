@@ -52,7 +52,7 @@ achieve_t achievement[100]={
 	{"Jura Va Ebzr","Yriry 5 Tynqvngbe Gnyrag.",ACH_TALENT,TLT_GLADIATOR},
 	{"Fxvyy Znfgre","Yriry 15 va nal fxvyy!",ACH_SPECIAL,0},
 	{"Onmnne Orunivbe","Yriry 5 Unttyvat Gnyrag.",ACH_TALENT,TLT_HAGGLING},
-	{"Trg Bhggn Qbqtr","Yriry 15 Qbqtr Fxvyy.",ACH_SKILL,SKILL_DODGE},
+	{"Znfgre Qbqtre","Qbqtrq 250 nggnpxf.",ACH_SKILL,SKILL_DODGE},					// done
 	// row 4
 	{"Crnfnagf Orjner","Yriry 15 Oheavangr Fxvyy.",ACH_SKILL,SKILL_BURNINATE},
 	{"Fubpx Inyhr","Yriry 15 Fubpx Fxvyy.",ACH_SKILL,SKILL_SHOCK},
@@ -122,7 +122,7 @@ achieve_t achievement[100]={
 	// row 10
 	{"RkGrezvangbe","Sbhaq gur Vasrfgrq Jbbqf.",ACH_SPECIAL,0},		// AA change
 	{"Buzzzz","Yriry 5 Zrqvgngvba Gnyrag.",ACH_TALENT,TLT_MEDITATION},
-	{"Xnezvp Onynapr","Yriry 15 Erfgbengvba Fxvyy.",ACH_SKILL,SKILL_RESTORE},
+	{"Znfgre Erfgbere","Zntvpnyyl cerirag 10000 qnzntr.",ACH_SKILL,SKILL_RESTORE},	// done
 	{"Bhgjvg & Bhgynfg","Yriry 15 Fheiviny Fxvyy.",ACH_SKILL,SKILL_SURVIVAL},
 	{"Syhfurq","Yriry 15 Qenva Fxvyy.",ACH_SKILL,SKILL_DRAIN},
 	{"Rneguzbire","Yriry 15 Fgbar Fcvxr Fxvyy.",ACH_SKILL,SKILL_SPIKE},

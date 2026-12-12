@@ -1185,7 +1185,10 @@ void LoadGame(void)
 		ResetInterface();
 		PlayerCalcStats();
 		if(player.invinc<30)
+		{
 			player.invinc=30;	// and make you invincible briefly
+			player.var[VAA_IFRAMEWHY]=0;
+		}
 	}
 }
 

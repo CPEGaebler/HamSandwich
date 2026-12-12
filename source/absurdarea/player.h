@@ -339,6 +339,10 @@
 #define VAA_ENERGYMP	914 // 914: MP spend for energy achievement
 #define VAA_ENERGYACH	915 // 915: Energy achieve get
 #define VAA_PLAGUERAT	916 // 916: Number of plaguerats
+#define VAA_IFRAMEWHY	917 // 917: Why do you have iframes? 1=Dodge, 2=Restoration
+#define VAA_NUMDODGED	918 // 918: Number of attacks dodged
+#define VAA_NUMAVOIDLO	919 // 919: Amount of damage avoided with Restoration invincibility, low byte
+#define VAA_NUMAVOIDHI	920 // 920: Amount of damage avoided with Restoration invincibility, high byte
 
 #define PLAYER_SKILLS	(50)	// the most skills the player can have.  Presumably the map will be setup appropriately
 #define MAX_LEVEL		(50)	// the highest level you can level up to
@@ -525,5 +529,6 @@ void MadcapPlayer(void);
 void PlayerAddKill(byte type);
 
 byte PlayerUpgradeStatus(byte n);
+void DodgedAttack(word damage);
 
 #endif

@@ -226,6 +226,7 @@ void InitPlayer(byte initWhat,byte world,byte level)
 		if(player.skillHave[i]==SKILL_PLAGUE)
 			player.skillClock[i]=0;
 	player.var[VAA_PLAGUERAT]=0;
+	player.var[VAA_IFRAMEWHY]=0;
 }
 
 void MadcapPlayer(void)
@@ -1355,4 +1356,27 @@ byte PlayerUpgradeStatus(byte n)
 		return 1;
 
 	return 0;
+}
+
+void DodgedAttack(word damage)
+{
+	if (player.var[VAA_IFRAMEWHY]==1)
+	{
+		if (player.var[VAA_NUMDODGED]<255)
+			player.var[VAA_NUMDODGED]++;
+		if (player.var[VAA_NUMDODGED]>=250)
+			AchieveNow(29);
+	}
+	if (player.var[VAA_IFRAMEWHY]==2)
+	{
+		word total=(word)(player.var[VAA_NUMAVOIDHI])*256+player.var[VAA_NUMAVOIDLO];
+		if (total<65535-damage)
+			total+=damage;
+		else
+			total=65535;
+		if(total>=10000)
+			AchieveNow(92);
+		player.var[VAA_NUMAVOIDHI]=total/256;
+		player.var[VAA_NUMAVOIDLO]=total%256;
+	}
 }
