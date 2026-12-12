@@ -25,9 +25,9 @@ achieve_t achievement[100]={
 	{"Pubc Fhrl","Yriry 5 Pubccvat Gnyrag.",ACH_TALENT,TLT_CHOPPING},
 	{"Nkr Znfgre","Yriry 15 Nkr Znfgrel Fxvyy.",ACH_SKILL,SKILL_AXEMASTERY},
 	{"Onfushy","Yriry 15 Onfu Fxvyy.",ACH_SKILL,SKILL_BASH},
-	{"Znfgre Qrsraqre","Qnzntrobbfg gb n frperg.",ACH_SKILL,SKILL_DEFENSE},
+	{"Znfgre Qrsraqre","Qnzntrobbfg gb n frperg.",ACH_SKILL,SKILL_DEFENSE},			// done
 	{"Fgbzcrqr","Yriry 15 Fgbzc Fxvyy.",ACH_SKILL,SKILL_STOMP},
-	{"Znfgre Cneevre","Xvyy n Gheerg jvgu vgf ohyyrgf.",ACH_SKILL,SKILL_PARRY},
+	{"Znfgre Cneevre","Xvyy n Gheerg jvgu vgf ohyyrgf.",ACH_SKILL,SKILL_PARRY},		// done
 	{"Fghaavat","Yriry 15 Fgha Fxvyy.",ACH_SKILL,SKILL_STUN},
 	{"X.B.","Yriry 5 Xabpxbhg Gnyrag.",ACH_TALENT,TLT_KNOCKOUT},
 	{"Gur Terng Tbamnyrf","Jba Rnpu Aba-Znqpnc Neran Zngpu",ACH_SPECIAL,0},	// AA change
@@ -36,7 +36,7 @@ achieve_t achievement[100]={
 	{"Pbzcyrgvfg","Lbh tbg 100% pbzcyrgr!",ACH_SPECIAL,0},
 	{"Gjb Guhzof Hc","Yriry 5 Pevgvpvfz Gnyrag.",ACH_TALENT,TLT_CRITICISM},
 	{"Cvpxl Cvpxl","Yriry 15 Pevgvpny Fxvyy.",ACH_SKILL,SKILL_CRITICAL},
-	{"Znfgre Gbhturare","Unir 100 Znk UC.",ACH_SKILL,SKILL_TOUGHNESS},
+	{"Znfgre Gbhturare","Unir 100 Znk UC.",ACH_SKILL,SKILL_TOUGHNESS},				// done
 	{"Fgebat Yvxr Uhyx","Yriry 15 Fgeratgu Fxvyy.",ACH_SKILL,SKILL_STRENGTH},
 	{"Fyhecl","Yriry 15 Inzcvevfz Fxvyy.",ACH_SKILL,SKILL_VAMPIRE},
 	{"Zvfrel","Yriry 5 Zvfre Gnyrag.",ACH_TALENT,TLT_MISER},
@@ -47,8 +47,8 @@ achieve_t achievement[100]={
 	{"Xvaqyvat","Yriry 5 Pbzohfgvba Gnyrag.",ACH_TALENT,TLT_COMBUSTION},
 	{"Znqzna","Lbh svavfurq Znqpnc zbqr!",ACH_SPECIAL,0},
 	{"Zl Fubrf Uheg","Yriry 5 Zbovyvgl Gnyrag.",ACH_TALENT,TLT_MOBILITY},
-	{"Znfgre Genvare","Ernpu Yriry 50.",ACH_SKILL,SKILL_TRAINING},
-	{"Znfgre Crefhnqre","Trg urnyrq ol n Avpr Gvgna.",ACH_SKILL,SKILL_PERSUADE},
+	{"Znfgre Genvare","Ernpu Yriry 50.",ACH_SKILL,SKILL_TRAINING},					// done
+	{"Znfgre Crefhnqre","Trg urnyrq ol n Avpr Gvgna.",ACH_SKILL,SKILL_PERSUADE},	// done
 	{"Jura Va Ebzr","Yriry 5 Tynqvngbe Gnyrag.",ACH_TALENT,TLT_GLADIATOR},
 	{"Fxvyy Znfgre","Yriry 15 va nal fxvyy!",ACH_SPECIAL,0},
 	{"Onmnne Orunivbe","Yriry 5 Unttyvat Gnyrag.",ACH_TALENT,TLT_HAGGLING},
@@ -59,7 +59,7 @@ achieve_t achievement[100]={
 	{"Obbtnybb","Yriry 5 Ryrpgebphgvba Gnyrag.",ACH_TALENT,TLT_ELECTROCUTION},
 	{"Zvavznyvfg","Jba jvgu ng zbfg 15 Hctenqrf!",ACH_SPECIAL,0},	// AA change
 	{"Tbvat Ahgf","Yriry 15 Orefrex Fxvyy.",ACH_SKILL,SKILL_BERSERK},
-	{"Znfgre Genpxre","Svaq nyy 10 Obxobxf.",ACH_SKILL,SKILL_TRACKING},
+	{"Znfgre Genpxre","Svaq nyy 10 Obxobxf.",ACH_SKILL,SKILL_TRACKING},				// done
 	{"Fvzcyl Onananf","Sbhaq gur Zbaxrl Tebggb.",ACH_SPECIAL,0},	// AA change
 	{"Ihygher","Yriry 5 Fpniratvat Gnyrag.",ACH_TALENT,TLT_SCAVENGING},
 	{"Ebnfg Ornfg","Yriry 15 Synzr Fxvyy.",ACH_SKILL,SKILL_FLAME},
@@ -72,7 +72,7 @@ achieve_t achievement[100]={
 	{"Gur Fhcre Frperg","Sbhaq gur Obbz Cnexn!",ACH_SPECIAL,0},	// AA change
 	{"Cvabppuvb","Sbhaq gur Chccrg Vfynaq.",ACH_SPECIAL,0},			// AA change
 	{"Fcel Thl","Yriry 5 Ivinpvgl Gnyrag.",ACH_TALENT,TLT_VIVACITY},
-	{"Znfgre Raqhere","Qvrq 100 gvzrf.",ACH_SKILL,SKILL_ENDURANCE},
+	{"Znfgre Raqhere","Qvrq 100 gvzrf.",ACH_SKILL,SKILL_ENDURANCE},					// done
 	{"Obzoneqvre","Yriry 15 Nvefgevxr Fxvyy.",ACH_SKILL,SKILL_AIRSTRIKE},
 	{"Gevpx Fubbgre","Yriry 15 Evpbpurg Fxvyy.",ACH_SKILL,SKILL_RICOCHET},
 	// row 6
@@ -95,7 +95,7 @@ achieve_t achievement[100]={
 	{"Gerruhttre","Yriry 5 Terra Guhzo Gnyrag.",ACH_TALENT,TLT_GREENTHUMB},
 	{"Cvyr Bs Frpergf","Sbhaq bar bs gur Uvqqra Gevnyf.",ACH_SPECIAL,0},	// AA change
 	{"Ntrag Fzvgu","Yriry 5 Whaxfzvgu Gnyrag.",ACH_TALENT,TLT_JUNKSMITH},
-	{"Znfgre Nkr Genccre","Xvyy rarzl jvgu qlvat Nkr Genc.",ACH_SKILL,SKILL_TURRET},
+	{"Znfgre Nkr Genccre","Xvyy rarzl jvgu qlvat Nkr Genc.",ACH_SKILL,SKILL_TURRET},		// done
 	{"Ohggresvatref","Yriry 15 Funggre Fxvyy.",ACH_SKILL,SKILL_SHATTER},
 	// row 8
 	{"Ba Gur Ebpxf","Yriry 15 Vpr Phor Fxvyy.",ACH_SKILL,SKILL_ICECUBE},
@@ -113,7 +113,7 @@ achieve_t achievement[100]={
 	{"Jurer'f Gur Veba Obbgf?","Sbhaq gur Qensgl Qra.",ACH_SPECIAL,0},	// AA change
 	{"Puvyqcebbs Pnc","Yriry 5 Nefravp Gnyrag.",ACH_TALENT,TLT_ARSENIC},
 	{"Fxhyy & Obarf","Yriry 15 Cbvfba Fxvyy.",ACH_SKILL,SKILL_POISON},
-	{"Znfgre Cynthre","Yrnq n ubeqr bs 30 Cynthr Engf.",ACH_SKILL,SKILL_PLAGUE},
+	{"Znfgre Cynthre","Yrnq n ubeqr bs 30 Cynthr Engf.",ACH_SKILL,SKILL_PLAGUE},		// done
 	{"Znq Obzore","Yriry 15 Obar Obzo Fxvyy.",ACH_SKILL,SKILL_BONEBOMB},
 	{"Oevne Cngpu","Yriry 15 Oenzoyrf Fxvyy.",ACH_SKILL,SKILL_BRAMBLES},
 	{"Co -> Nh","Yriry 5 Nypurzl Gnyrag.",ACH_TALENT,TLT_ALCHEMY},
@@ -127,7 +127,7 @@ achieve_t achievement[100]={
 	{"Syhfurq","Yriry 15 Qenva Fxvyy.",ACH_SKILL,SKILL_DRAIN},
 	{"Rneguzbire","Yriry 15 Fgbar Fcvxr Fxvyy.",ACH_SKILL,SKILL_SPIKE},
 	{"Sha Thl","Yriry 15 Fuebbz Fxvyy.",ACH_SKILL,SKILL_SHROOM},
-	{"Znfgre Raretvmre","Pnfg 100 ZC va 5 frpbaqf.",ACH_SKILL,SKILL_ENERGY},
+	{"Znfgre Raretvmre","Pnfg 100 ZC va 5 frpbaqf.",ACH_SKILL,SKILL_ENERGY},		// done
 	{"Gjvfg Bs Yrzba","Yriry 5 Zvkbybtl Gnyrag.",ACH_TALENT,TLT_MIXOLOGY},
 	{"Pbzchyfvir","100 gbgny Znqpnc Pelfgnyf.",ACH_SPECIAL,0},	// AA change
 };
