@@ -365,9 +365,14 @@ void CheckForNewMods(byte newAch,byte *m)
 	if(vcnt>=5)
 	{
 		m[0]=modVert[(newAch%10)];
-		if(opt.modifier[m[0]])
+		if(m[0]==MOD_LITERACY && !opt.achieve[44])	// AA is being mean
 			m[0]=0;
-		opt.modifier[m[0]]=1;
+		else
+		{
+			if(opt.modifier[m[0]])
+				m[0]=0;
+			opt.modifier[m[0]]=1;
+		}
 	}
 	if(hcnt>=5)
 	{
