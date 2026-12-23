@@ -2392,6 +2392,18 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 		if(player.var[VAA_FLAMECOMBO]>=30)
 			AchieveNow(38);
 	}
+	if(team==EVIL && ( (meleeAttacker && meleeAttacker->type==MONS_BONEHEAD) ||
+						(meleeAttacker==NULL && (bulletHittingType==BLT_SKELSHOT || bulletHittingType==BLT_BONEBOOM))))
+	{
+		word dam=RetrieveWordFromVars(VAA_BONEDAMAGE);
+		if(dam<65535-damage)
+			dam+=damage;
+		else
+			dam=65535;
+		StoreWordInVars(VAA_BONEDAMAGE,dam);
+		if(dam>=20000)
+			AchieveNow(85);
+	}
 
 	if(hp<=0)
 	{
