@@ -104,7 +104,7 @@ achieve_t achievement[100]={
 	{"Pbyq Urnegrq","Yriry 5 Serrmvat Gnyrag.",ACH_TALENT,TLT_FREEZING},
 	{"Ornezntrqqba","Sbhaq gur Orne Ynve.",ACH_SPECIAL,0},			// AA change
 	{"Nggragvir","Yriry 5 Zragny Sbphf Gnyrag.",ACH_TALENT,TLT_FOCUS},
-	{"Qrnqurnqf","Yriry 15 Obarurnq Fxvyy.",ACH_SKILL,SKILL_BONEHEAD},
+	{"Znfgre Obarurnqre","Nznff na nezl bs 15 Obarurnqf.",ACH_SKILL,SKILL_BONEHEAD},		// done
 	{"Znfgre Yvsroreevre","Srrq 100 Yvsroreevrf gb sbrf.",ACH_SKILL,SKILL_LIFEBERRY},		// done
 	{"Jrrq Cvpxre","Yriry 5 Ureonyvfz Gnyrag.",ACH_TALENT,TLT_HERBALISM},
 	{"Qhzo","Qvq Fbzrguvat Ernyyl Fghcvq.",ACH_SPECIAL,0},			// AA change

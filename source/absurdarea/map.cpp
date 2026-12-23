@@ -1436,6 +1436,8 @@ void SummonGuyTag(Map *map,byte type,byte tag)
 			y++;
 		}
 	}
+	if(type==MONS_BONEHEAD && GuyCount(MONS_BONEHEAD)>=15)
+		AchieveNow(74);
 }
 
 void DropItemTag(Map *map,byte type,byte tag,byte fire)
@@ -1755,7 +1757,11 @@ void SpecialTakeEffect(byte num,Map *map,special_t *spcl,Guy *victim)
 						(spcl->effectY*TILE_HEIGHT+(TILE_HEIGHT/2))<<FIXSHIFT,
 						64*FIXAMT,spcl->value);
 				if(g)
+				{
 					g->tag=map->map[spcl->effectX+spcl->effectY*map->width].tag;
+					if(spcl->value==MONS_BONEHEAD && GuyCount(MONS_BONEHEAD)>=15)
+						AchieveNow(74);
+				}
 			}
 			else
 			{

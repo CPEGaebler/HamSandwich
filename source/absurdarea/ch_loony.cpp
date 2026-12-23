@@ -595,10 +595,16 @@ void CastSpell(Guy *me)
 			else
 			{
 				MakeNormalSound(SND_SKELSUMMON);
-				if(GuyCount(MONS_BONEHEAD)>(int)SpecificSkillVal(0,SKILL_BONEHEAD))
+				word bc=GuyCount(MONS_BONEHEAD);
+				if(bc>(int)SpecificSkillVal(0,SKILL_BONEHEAD))
+				{
 					KillWeakest(MONS_BONEHEAD);
+					bc--;
+				}
 				DoMove(g,ANIM_A1,128,1,0,0);
 				MakeRingParticle(g->x,g->y,0,32,32);
+				if(bc>=15)
+					AchieveNow(74);
 			}
 			break;
 		case SKILL_BONEBOMB:
