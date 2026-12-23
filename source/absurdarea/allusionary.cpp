@@ -28,12 +28,12 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	 "The first town was what decided my naming convention. \"Eisburg\" becomes \"Einsburg,\" literally \"One + Village\" in German. "
 	 "The other towns follow a similar pattern in other languages - \"Tweestad\" is \"Two + City\" in Dutch, \"Sankyo\" = \"Three + "
 	 "Big City\" in Japanese, and the mushroom one, according to Google Translate, is \"Four + Camp\" in Maori. They also sound like "
-	 "other English words - \"Twisted,\" \"Thank You,\" and \"Weapon,\" but those words don't mean anything here."
+	 "other English words - \"Twisted,\" \"Thank You,\" and \"Weapon,\" but those words don't have a double meaning here."
 	},
 	{"Curium",
 	 "Well, in LL2 it's called \"Healium,\" so this one cures instead of heals. Also, the Frostbane is mixed with \"22 other "
 	 "flavors\" because... well, did you read the LL2 allusion for Healium? She's mixing a batch of KFC? Well, Dr. Pepper is made "
-	 "from a mix of \"23 flavors.\""
+	 "from a mix of \"23 flavors.\" Same joke, different junk food."
 	},
 	{"No, No, It's A Medicine",
 	 "While on the subject of Curium... the real life Curium is an element like Helium. Except it's not like helium, because helium "
@@ -106,7 +106,7 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	 "If you try to sharpen an already-sharpened axe, Woody will tell you the metal hasn't been folded enough to hold an edge that "
 	 "sharp. This is a reference to the myth that Japanese swords were SO sharp because they folded the metal over 1,000 times. "
 	 "Actually, they folded the steel 1,000 times because it was poor quality and had too much carbon, and they had to fold it to "
-	 "squeeze the extra carbon out. Or maybe Japanese metalsmiths had a former career as pastry chefs."
+	 "squeeze the extra carbon out. Or maybe lots of Japanese metalsmiths had former careers as pastry chefs."
 	},
 	{"Tina",
 	 "I dunno, I just think it's funny to have the super serious gladiator mistress become a ditzy valley girl.",
@@ -169,8 +169,8 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	{"Geoffrey",
 	 "Somewhere in the LL2 developer commentary or something, it says Geoffrey was originally going to have some role in the axe "
 	 "smugglers operation run by the Onion Ring. I decided, like many other things in Absurd Area, that I was just gonna put it in "
-	 "if Jamul wasn't. It's like the old \"Are you gonna eat that?\" And then I just snatch it right off the plate. He wasn't eating "
-	 "it, it's mine now."
+	 "if Jamul wasn't. It's like the old \"Are you gonna eat that?\" And then I just snatch it right off the plate without waiting "
+	 "for an answer. He wasn't eating it, it's mine now."
 	},
 	{"Curaga",
 	 "Curaga already gave off stoner vibes in the original... so I just leaned into it. Exaggeration is cheaply funny, and I never "
@@ -329,14 +329,14 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	 "The maze gave me the most trouble, not just designing the maze part, but also the Souvenir Swords! I had to change how I did "
 	 "the sections at the top and sides, with the NPCs watching you, because the Souvenir Swords can appear on any empty floor. And "
 	 "you can't place creatures on top of an item, or an item under a creature... So Swords would appear under Tina et al! I had to "
-	 "summon them with specials. Then, later, I found you can copy+paste items under a creature. Oh well. I am rather pleased with "
-	 "hiding a Bokbok in the arena!"
+	 "summon the NPCs with specials. Then, later, I found you can copy+paste items under a creature. Oh well. Also, I am rather "
+	 "pleased with hiding a Bokbok in the arena!"
 	},
 	{"Arena Capital",
 	 "I drew circles in MS Paint to make sure I got the circular shapes correct! Also, the original reason the 3x3 walls are dark in "
 	 "the middle is, I was going to add Tinpot Generals in there to make the arena missions more challenging. I thought the arena "
 	 "matches would have you win when all the monsters of a certain tag were killed. That was just a guess, and I was wrong! It ends "
-	 "when there is nobody left on the Badguy team. So I scrapped that. But I liked the look as it is now."
+	 "when there is nobody left on the Badguy team. So I scrapped that. But I liked the look, so I kept it."
 	},
 	{ "Arena Side",
 	 "I just like hiding things behind secrets. Hiding Betty in a secret side entrance seemed like a cool idea. I had to add "
@@ -346,7 +346,7 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	},
 	{"Firewall",
 	 "The first monster I added! I wasn't originally going to add more, but that didn't last long. I was already going to have a "
-	 "volcano area, so this was the obvious choice. A Firewall is something that blocks your network from attacks, which is why the "
+	 "volcano area, so this was an obvious addition. A Firewall is something that blocks your network from attacks, which is why the "
 	 "Firewall erases nearby projectiles! I then had to tweak the code to make sure it only erased the correct projectiles, and not "
 	 "dropped items or explosions that have already dealt damage. More effort than I expected!"
 	},
@@ -364,7 +364,7 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	{"One Punch",
 	 "There's an anime or manga or whatever called \"One Punch Man,\" about a guy who is so powerful he can defeat anything in one "
 	 "punch. But, that doesn't help him do his taxes or whatever. I haven't seen any of it. But I wanted to add a late-game puppet "
-	 "enemy, since all the other toy types get a late game version. They're usually pretty easy to avoid, but when you DO get tagged "
+	 "enemy, since all the other toy types get a late game version. These guys are usually pretty easy to avoid, but when you DO get tagged "
 	 "it is satisfyingly dramatic. And then I had to re-use the damage boost from the Monkey Grotto! If you're having trouble with "
 	 "that jump, a Safety Amulet can be a massive help."
 	},
@@ -453,10 +453,10 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	 "This trial is based on the arena defense missions. Only, this one is a lot more extra! There are a lot of weak enemies because "
 	 "the Gladiator skill path focuses on crowd control, but you will have to strategize a bit. Boneheads are a big help; anything "
 	 "that gives your opponents extra targets can be a big help! Plague fans will also have fun. But as long as you have a powerful "
-	 "build you'll be fine. Just don't stray too far chasing down enemies and let the monsters swarm in from the other side."
+	 "build you'll be fine. Just don't stray too far chasing down enemies and accidentally let the monsters swarm in from the other side."
 	},
 	{"Marksman's Trial",
-	 "OK, this trial doesn't really have anything to do with marksmanship. It used to be called the Ranger, not the Marksman, and "
+	 "OK, this trial doesn't really have anything to do with marksmanship. The Marksman path used to be called the Ranger, and "
 	 "it had skills like Dodge and Tracking. So, that kinda fit better. I wanted to keep the trial I'd designed, so when I redid the "
 	 "class system, I just ignored the fact that it didn't fit. Hey, the Tossing Talent pushes enemies away, which will help here! "
 	 "Anyway, this trial is also a boosted version of a type of arena match. Actually, they all are, except the Enchanter's Trial."
@@ -476,7 +476,7 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	{"Mystery of the Trials",
 	 "You may be wondering what's up with the trials. They're set in some kinda spooky buildings, embedded in some dark spooky "
 	 "caves, and Phase 2 of the trials is against Titanic Titans? What's the deal? Well, I didn't actually write lore for them. "
-	 "But if I had to, it would be something about somebody imprisoning them because they couldn't kill the things, waiting for "
+	 "But if I had to, it would be something about somebody imprisoning the Titans because they couldn't kill the things, waiting for "
 	 "somebody to do the job for them. If this was a serious game I would have written something. But... I do plan to make more "
 	 "games... And this is the sort of idea I would definitely re-use!"
 	},
@@ -488,9 +488,10 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	 "themselves.)"
 	},	// 90
 	{"Gallery Goals",
-	 "One of the Gallery Goals has spoilers, so I invented a system to encrypt them. No opening the Graphics folder to see them! "
-	 "In case you are reading this without having found all the Gallery Goals yet, I'll give a one-word hint for each one. 01: "
-	 "Damage. 02: ComBOOM! 03: Artifact. 04: Purchase. 05: Presents. 06: Golden. 07: Supreme. 08-12: Trial."
+	 "One of the Gallery Goals has spoilers, so I originally invented a system to encrypt them. No opening the Graphics folder "
+	 "to see them! But in the Steam release, they used a different RNG so it didn't work. Also it's harder to find the files. Whatever. "
+	 "In case you are reading this without having found all of them yet, I'll give a one-word hint to find each Gallery Goal. "
+	 "01: Damage. 02: ComBOOM! 03: Artifacting. 04: Purchase. 05: Presents. 06: Goldsmith. 07: Supreme. 08-12: Trial."
 	},
 	{"Secret To Everybody",
 	 "This achievement name is a reference to the original Legend of Zelda. Well, the English translation, anyway. Anyway, Kinyova "
@@ -504,7 +505,7 @@ allusion_t allusion[NUM_ALLUSIONS]={
 	},
 	{"Where's The Iron Boots",
 	 "This achievement name is a reference to \"The Legend of Zelda: Ocarina of Time,\" in which an Ice Cavern holds the Iron Boots. "
-	 "Pretty straightforward. This one just holds more secrets!"
+	 "Pretty straightforward. This one doesn't have boots, just more secrets!"
 	},
 	{"Don't Bite Them",
 	 "This achievement name is because it's a poison cave, full of all the poisonous enemies. It's a reference to the fact that "
