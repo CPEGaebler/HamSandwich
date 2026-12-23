@@ -358,6 +358,8 @@
 #define BAR_PLAGUE		6	// 937-938: plague timer
 #define VAA_FLAMETIMER	939 // 939: flame acheivement 1 second timer
 #define VAA_FLAMECOMBO	940 // 940: flame damage combo counter
+#define VAA_BONEHEADACH	941 // 941: just summoned a 15th bonehead, should achieve
+#define VAA_DRAINACH	942 // 942: just drained a 10th enemy, should achieve
 
 #define PLAYER_SKILLS	(50)	// the most skills the player can have.  Presumably the map will be setup appropriately
 #define MAX_LEVEL		(50)	// the highest level you can level up to

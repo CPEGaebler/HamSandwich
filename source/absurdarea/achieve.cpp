@@ -126,7 +126,7 @@ achieve_t achievement[100]={
 	{"Buzzzz","Yriry 5 Zrqvgngvba Gnyrag.",ACH_TALENT,TLT_MEDITATION},
 	{"Znfgre Erfgbere","Zntvpnyyl cerirag 10000 qnzntr.",ACH_SKILL,SKILL_RESTORE},	// done
 	{"Znfgre Fheivibe","Urny 10% gb shyy jvgu Fheiviny.",ACH_SKILL,SKILL_SURVIVAL},	// done
-	{"Syhfurq","Yriry 15 Qenva Fxvyy.",ACH_SKILL,SKILL_DRAIN},
+	{"Znfgre Qenvare","Qenva 10 rarzvrf ng bapr.",ACH_SKILL,SKILL_DRAIN},			// done
 	{"Znfgre Fgbar Fcvxre","Fgbar Fcvxr n Ebpx Tbevyyn.",ACH_SKILL,SKILL_SPIKE},	// done
 	{"Znfgre Fuebbzre","Zhfu 200 Fuebbzf.",ACH_SKILL,SKILL_SHROOM},					// done
 	{"Znfgre Raretvmre","Pnfg 100 ZC va 5 frpbaqf.",ACH_SKILL,SKILL_ENERGY},		// done

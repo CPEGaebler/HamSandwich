@@ -2816,6 +2816,18 @@ byte NotBeingDrained(int who)
 	return 1;
 }
 
+byte NumBeingDrained()
+{
+	int i;
+	byte d=0;
+	for(i=0;i<MAX_BULLETS;i++)
+	{
+		if(bullet[i].type==BLT_DRAINMASTER)
+			d++;
+	}
+	return d;
+}
+
 byte EatItem(int x,int y)
 {
 	int i;

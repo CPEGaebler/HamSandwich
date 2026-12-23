@@ -604,7 +604,7 @@ void CastSpell(Guy *me)
 				DoMove(g,ANIM_A1,128,1,0,0);
 				MakeRingParticle(g->x,g->y,0,32,32);
 				if(bc>=15)
-					AchieveNow(74);
+					player.var[VAA_BONEHEADACH]=1;
 			}
 			break;
 		case SKILL_BONEBOMB:
@@ -786,6 +786,8 @@ void CastSpell(Guy *me)
 			{
 				b=FireBullet(i-1,GetGuy((word)i-1)->x,GetGuy((word)i-1)->y,GetGuy((word)i-1)->z+monsType[GetGuy((word)i-1)->type].height*FIXAMT,0,BLT_DRAINMASTER,(word)(SpecificSkillVal(0,SKILL_DRAIN)*(SpellDamageBoost(SC_DEATH))/100.0f));
 				MakeNormalSound(SND_DRAIN);
+				if(NumBeingDrained()>=10)
+					player.var[VAA_DRAINACH]=1;
 			}
 			break;
 		case SKILL_LIFEBERRY:
@@ -1184,6 +1186,16 @@ void LoonyControlCommon(Guy *me,mapTile_t *mapTile,world_t *world)
 		player.var[VAA_FLAMETIMER]--;
 		if(!player.var[VAA_FLAMETIMER])
 			player.var[VAA_FLAMECOMBO]=0;
+	}
+	if(player.var[VAA_BONEHEADACH])
+	{
+		player.var[VAA_BONEHEADACH]=0;
+		AchieveNow(74);
+	}
+	if(player.var[VAA_DRAINACH])
+	{
+		player.var[VAA_DRAINACH]=0;
+		AchieveNow(94);
 	}
 
 	SkillsUpdate();

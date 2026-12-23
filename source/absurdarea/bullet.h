@@ -234,6 +234,7 @@ void DestroyBullets(int x,int y,byte team,int radius);
 void DestroyBulletsOther(int x, int y, byte team, int radius, byte parttype);	// AA added for firewall, nicetitan
 void SmashTrees(int owner,int x,int y,int radius,Map *map);
 byte NotBeingDrained(int who);
+byte NumBeingDrained();
 void RenderBullet(bullet_t *me);
 byte EatItem(int x,int y);
 byte NumBulletItem(byte item);
