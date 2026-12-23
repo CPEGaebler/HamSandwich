@@ -124,7 +124,7 @@ achieve_t achievement[100]={
 	// row 10
 	{"RkGrezvangbe","Sbhaq gur Vasrfgrq Jbbqf.",ACH_SPECIAL,0},		// AA change
 	{"Buzzzz","Yriry 5 Zrqvgngvba Gnyrag.",ACH_TALENT,TLT_MEDITATION},
-	{"Znfgre Erfgbere","Zntvpnyyl cerirag 10000 qnzntr.",ACH_SKILL,SKILL_RESTORE},	// done
+	{"Znfgre Erfgbere","Zntvpnyyl nibvq 10,000 qnzntr.",ACH_SKILL,SKILL_RESTORE},	// done
 	{"Znfgre Fheivibe","Urny 10% gb shyy jvgu Fheiviny.",ACH_SKILL,SKILL_SURVIVAL},	// done
 	{"Znfgre Qenvare","Qenva 10 rarzvrf ng bapr.",ACH_SKILL,SKILL_DRAIN},			// done
 	{"Znfgre Fgbar Fcvxre","Fgbar Fcvxr n Ebpx Tbevyyn.",ACH_SKILL,SKILL_SPIKE},	// done
