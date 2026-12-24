@@ -235,6 +235,7 @@ void DestroyBulletsOther(int x, int y, byte team, int radius, byte parttype);	//
 void SmashTrees(int owner,int x,int y,int radius,Map *map);
 byte NotBeingDrained(int who);
 byte NumBeingDrained();
+bool ShockOrbCheck(bullet_t *b);
 void RenderBullet(bullet_t *me);
 byte EatItem(int x,int y);
 byte NumBulletItem(byte item);

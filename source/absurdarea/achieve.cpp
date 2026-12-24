@@ -57,7 +57,7 @@ achieve_t achievement[100]={
 	{"Znfgre Qbqtre","Qbqtrq 250 nggnpxf.",ACH_SKILL,SKILL_DODGE},					// done
 	// row 4
 	{"Znfgre Oheavangbe","Oheavangr n Sverjnyy.",ACH_SKILL,SKILL_BURNINATE},		// done
-	{"Fubpx Inyhr","Yriry 15 Fubpx Fxvyy.",ACH_SKILL,SKILL_SHOCK},
+	{"Znfgre Fubpx Beovfg","Fgnpx hc 5 Fubpx Beof.",ACH_SKILL,SKILL_SHOCK},			// done
 	{"Obbtnybb","Yriry 5 Ryrpgebphgvba Gnyrag.",ACH_TALENT,TLT_ELECTROCUTION},
 	{"Zvavznyvfg","Jba jvgu ng zbfg 15 Hctenqrf!",ACH_SPECIAL,0},	// AA change
 	{"Znfgre Orefrexre","50-rarzl Orefrex xvyyfgernx.",ACH_SKILL,SKILL_BERSERK},	// done
@@ -68,14 +68,14 @@ achieve_t achievement[100]={
 	{"Znfgre Yhpxre","Fryy be oernx 100 zntvp vgrzf.",ACH_SKILL,SKILL_LUCK},		// done
 	// row 5
 	{"Gbnfgznfgre","Yriry 15 Gbnfgvrf Fxvyy.",ACH_SKILL,SKILL_TOASTIES},
-	{"Znfgre Tnyre","Oybj njnl 200 rarzl ohyyrgf.",ACH_SKILL,SKILL_GALE},			// done
+	{"Znfgre Tnyre","Oybj njnl 200 rarzl ohyyrgf.",ACH_SKILL,SKILL_GALE},				// done
 	{"Juvgr Abvfr","Yriry 15 Fgngvp Fxvyy.",ACH_SKILL,SKILL_STATIC},
 	{"Cbyvgvpny Nfcvengvbaf","Yriry 5 Jvaqont Gnyrag.",ACH_TALENT,TLT_WINDBAG},
 	{"Gur Fhcre Frperg","Sbhaq gur Obbz Cnexn!",ACH_SPECIAL,0},	// AA change
 	{"Cvabppuvb","Sbhaq gur Chccrg Vfynaq.",ACH_SPECIAL,0},			// AA change
 	{"Fcel Thl","Yriry 5 Ivinpvgl Gnyrag.",ACH_TALENT,TLT_VIVACITY},
-	{"Znfgre Raqhere","Qvrq 100 gvzrf.",ACH_SKILL,SKILL_ENDURANCE},					// done
-	{"Obzoneqvre","Yriry 15 Nvefgevxr Fxvyy.",ACH_SKILL,SKILL_AIRSTRIKE},
+	{"Znfgre Raqhere","Qvrq 100 gvzrf.",ACH_SKILL,SKILL_ENDURANCE},						// done
+	{"Znfgre Nve Fgevxre","20 xvyyf jvgu bar Nve Fgevxr.",ACH_SKILL,SKILL_AIRSTRIKE},	// done
 	{"Gevpx Fubbgre","Yriry 15 Evpbpurg Fxvyy.",ACH_SKILL,SKILL_RICOCHET},
 	// row 6
 	{"Znfgre Urng Fuvryqre","Zryg 100 zryrr nggnpxref.",ACH_SKILL,SKILL_HEATSHIELD},		// done

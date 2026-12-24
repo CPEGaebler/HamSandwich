@@ -364,6 +364,8 @@
 #define VAA_AXESPEEDACH	945 // 945: just got axe speed achievement. 1=melee, 2=throw
 #define VAA_JUMPSHOT	946 // 946: number oneshotted with jump attacks
 #define VAA_CRYOKILL	947 // 947: number killed by Cryozoids
+#define VAA_SHOCKACH	948 // 948: just got shock orb achievement
+#define VAA_AIRSTRIKE	949 // 949: kills in a single airstrike
 
 #define PLAYER_SKILLS	(50)	// the most skills the player can have.  Presumably the map will be setup appropriately
 #define MAX_LEVEL		(50)	// the highest level you can level up to

@@ -1911,6 +1911,8 @@ void HitBadguys(bullet_t *me,Map *map,world_t *world)
 
 	if (me->type==BLT_KABOOM)
 		kaboomType=me->pierces;
+	if(me->type==BLT_AXEBOOM)
+		player.var[VAA_AIRSTRIKE]=0;
 
 	start=0;
 	while(1)
@@ -2826,6 +2828,23 @@ byte NumBeingDrained()
 			d++;
 	}
 	return d;
+}
+
+bool ShockOrbCheck(bullet_t* b)
+{
+	if (!b)
+		return false;
+
+	int i;
+	int c=0;
+	for(int i=0;i<MAX_BULLETS;i++)
+		if(bullet[i].type==BLT_SHOCKORB && Distance(b->x, b->y, bullet[i].x, bullet[i].y)<=75*FIXAMT)	// b itself is included
+		{
+			c++;
+			if (c>=5)
+				return true;
+		}
+	return false;
 }
 
 byte EatItem(int x,int y)

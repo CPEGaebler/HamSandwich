@@ -2666,6 +2666,13 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 					if(player.var[VAA_CRYOKILL]>=200)
 						AchieveNow(60);
 				}
+				if (team==EVIL && bulletHittingType==BLT_AXEBOOM)
+				{
+					if(player.var[VAA_AIRSTRIKE]<255)
+						player.var[VAA_AIRSTRIKE]++;
+					if(player.var[VAA_AIRSTRIKE]>=20)
+						AchieveNow(48);
+				}
 			}
 			else if(meleeAttacker->type==MONS_GHOST || meleeAttacker->type==MONS_BONEHEAD || (meleeAttacker->type==MONS_MOUSE4 && meleeAttacker->mindControl==0))
 			{

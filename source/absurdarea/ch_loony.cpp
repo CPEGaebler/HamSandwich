@@ -652,7 +652,11 @@ void CastSpell(Guy *me)
 		case SKILL_SHOCK:
 			x=me->x+Cosine(me->facing*32)*24;
 			y=me->y+Sine(me->facing*32)*24;
-			FireBullet(goodguy->ID,x,y,FIXAMT*20,me->facing*32,BLT_SHOCKORB,(word)(SpecificSkillVal(0,SKILL_SHOCK)*(SpellDamageBoost(SC_WIND))/100.0f));
+			{
+				bullet_t *b=FireBullet(goodguy->ID,x,y,FIXAMT*20,me->facing*32,BLT_SHOCKORB,(word)(SpecificSkillVal(0,SKILL_SHOCK)*(SpellDamageBoost(SC_WIND))/100.0f));
+				if(b && ShockOrbCheck(b))
+					player.var[VAA_SHOCKACH]=1;
+			}
 			if(!(levelDef[player.levelNum].flags&LF_TOWN))
 				TalentPoint(TLT_WINDBAG,1);
 			break;
@@ -1203,6 +1207,11 @@ void LoonyControlCommon(Guy *me,mapTile_t *mapTile,world_t *world)
 	{
 		AchieveNow(player.var[VAA_AXESPEEDACH]==1 ? 2 : 79);
 		player.var[VAA_AXESPEEDACH]=0;
+	}
+	if(player.var[VAA_SHOCKACH])
+	{
+		AchieveNow(31);
+		player.var[VAA_SHOCKACH]=0;
 	}
 
 	SkillsUpdate();
