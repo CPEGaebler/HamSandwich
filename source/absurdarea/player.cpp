@@ -1306,6 +1306,8 @@ void PlayerAddKill(byte type)
 #endif
 	player.kills++;
 	Steam()->IncrementStat("kills", player.kills, 1);
+	if(player.kills>=10000)
+		AchieveNow(15);
 #if 0 // AA removed
 #ifdef DIRECTORS
 	if(type==KC_ONION && w>=500)

@@ -39,7 +39,7 @@ achieve_t achievement[100]={
 	{"Gjb Guhzof Hc","Yriry 5 Pevgvpvfz Gnyrag.",ACH_TALENT,TLT_CRITICISM},
 	{"Cvpxl Cvpxl","Yriry 15 Pevgvpny Fxvyy.",ACH_SKILL,SKILL_CRITICAL},
 	{"Znfgre Gbhturare","Unir 100 Znk UC.",ACH_SKILL,SKILL_TOUGHNESS},				// done
-	{"Fgebat Yvxr Uhyx","Yriry 15 Fgeratgu Fxvyy.",ACH_SKILL,SKILL_STRENGTH},
+	{"Znfgre Fgeratgurare","Qrsrng 10,000 rarzvrf.",ACH_SKILL,SKILL_STRENGTH},		// done
 	{"Znfgre Inzcvevfg","Fyhec 500 UC sebz rarzvrf.",ACH_SKILL,SKILL_VAMPIRE},		// done
 	{"Zvfrel","Yriry 5 Zvfre Gnyrag.",ACH_TALENT,TLT_MISER},
 	{"Frperg Gb Rirelobql","Sbhaq Xvalbin.",ACH_SPECIAL,0},						// AA change
