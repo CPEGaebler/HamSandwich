@@ -2658,6 +2658,14 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 				if (team==EVIL && type==MONS_FIREWALL && (bulletHittingType==BLT_BURNINATE ||
 									bulletHittingType==BLT_BURNFLAME2 || (bulletHittingType==BLT_KABOOM && kaboomType==2)))
 					AchieveNow(30);
+				if (team==EVIL && bulletHittingType==BLT_CRYO &&
+					bulletHittingOwner!=65535 && GetGuy(bulletHittingOwner)->type == MONS_CRYOZOID)
+				{
+					if(player.var[VAA_CRYOKILL]<255)
+						player.var[VAA_CRYOKILL]++;
+					if(player.var[VAA_CRYOKILL]>=200)
+						AchieveNow(60);
+				}
 			}
 			else if(meleeAttacker->type==MONS_GHOST || meleeAttacker->type==MONS_BONEHEAD || (meleeAttacker->type==MONS_MOUSE4 && meleeAttacker->mindControl==0))
 			{
