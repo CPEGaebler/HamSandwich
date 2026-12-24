@@ -1123,6 +1123,9 @@ void PlayerCalcStats(void)
 
 	if(player.axeMode==1 && SpecificSkillLevel(SKILL_THROWING)==0)
 		player.axeMode=0;
+
+	if(player.axeSpeed>=25)
+		player.var[VAA_AXESPEEDACH]=player.axeMode+1;
 }
 
 void PlayerBackToLastTown(byte *mapNum)

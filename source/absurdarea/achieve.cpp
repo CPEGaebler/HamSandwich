@@ -25,12 +25,12 @@ achieve_t achievement[100]={
 	// row 1
 	{"Ureb","Lbh jba gur tnzr!",ACH_SPECIAL,0},
 	{"Pubc Fhrl","Yriry 5 Pubccvat Gnyrag.",ACH_TALENT,TLT_CHOPPING},
-	{"Nkr Znfgre","Yriry 15 Nkr Znfgrel Fxvyy.",ACH_SKILL,SKILL_AXEMASTERY},
+	{"Znfgre Nkr Znfgrere","Zryrr Nkr Fcrrq ng yrnfg 25.",ACH_SKILL,SKILL_AXEMASTERY},	// done
 	{"Onfushy","Yriry 15 Onfu Fxvyy.",ACH_SKILL,SKILL_BASH},
-	{"Znfgre Qrsraqre","Trg Bar Chapurq gb n frperg.",ACH_SKILL,SKILL_DEFENSE},		// done
-	{"Znfgre Fgbzcre","Fgha 15 rarzvrf jvgu bar Fgbzc.",ACH_SKILL,SKILL_STOMP},		// done
-	{"Znfgre Cneevre","Xvyy Gheerg jvgu bayl ohyyrgf.",ACH_SKILL,SKILL_PARRY},		// done
-	{"Znfgre Fghaare","Fgha n obff rarzl zvq-nggnpx.",ACH_SKILL,SKILL_STUN},		// done
+	{"Znfgre Qrsraqre","Trg Bar Chapurq gb n frperg.",ACH_SKILL,SKILL_DEFENSE},			// done
+	{"Znfgre Fgbzcre","Fgha 15 rarzvrf jvgu bar Fgbzc.",ACH_SKILL,SKILL_STOMP},			// done
+	{"Znfgre Cneevre","Xvyy Gheerg jvgu bayl ohyyrgf.",ACH_SKILL,SKILL_PARRY},			// done
+	{"Znfgre Fghaare","Fgha n obff rarzl zvq-nggnpx.",ACH_SKILL,SKILL_STUN},			// done
 	{"X.B.","Yriry 5 Xabpxbhg Gnyrag.",ACH_TALENT,TLT_KNOCKOUT},
 	{"Gur Terng Tbamnyrf","Jba Rnpu Aba-Znqpnc Neran Zngpu",ACH_SPECIAL,0},	// AA change
 	// row 2
@@ -109,7 +109,7 @@ achieve_t achievement[100]={
 	{"Jrrq Cvpxre","Yriry 5 Ureonyvfz Gnyrag.",ACH_TALENT,TLT_HERBALISM},
 	{"Qhzo","Qvq Fbzrguvat Ernyyl Fghcvq.",ACH_SPECIAL,0},			// AA change
 	{"Pybooreva' Gvzr","Yriry 5 Pybpxjbex Gnyrag.",ACH_TALENT,TLT_CLOCKWORK},
-	{"Nkr Njnl","Yriry 15 Guebjvat Fxvyy.",ACH_SKILL,SKILL_THROWING},
+	{"Znfgre Guebjre","Guebjvat Nkr Fcrrq ng yrnfg 25.",ACH_SKILL,SKILL_THROWING},			// done
 	// row 9
 	{"Vaivapvoyr","Yriry 5 Fgbarfxva Gnyrag.",ACH_TALENT,TLT_STONESKIN},
 	{"Jurer'f Gur Veba Obbgf?","Sbhaq gur Qensgl Qra.",ACH_SPECIAL,0},	// AA change

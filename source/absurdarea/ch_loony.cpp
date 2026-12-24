@@ -1197,6 +1197,11 @@ void LoonyControlCommon(Guy *me,mapTile_t *mapTile,world_t *world)
 		player.var[VAA_DRAINACH]=0;
 		AchieveNow(94);
 	}
+	if(player.var[VAA_AXESPEEDACH])
+	{
+		AchieveNow(player.var[VAA_AXESPEEDACH]==1 ? 2 : 79);
+		player.var[VAA_AXESPEEDACH]=0;
+	}
 
 	SkillsUpdate();
 
