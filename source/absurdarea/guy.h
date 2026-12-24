@@ -111,6 +111,7 @@ inline GuyPtr::GuyPtr(Guy* guy) : id(guy ? guy->ID : INVALID) {}
 extern Guy *goodguy;
 extern Guy *meleeAttacker;
 extern byte isCritical;
+extern byte isJump;
 
 void InitGuys(int max);
 void ExitGuys(void);

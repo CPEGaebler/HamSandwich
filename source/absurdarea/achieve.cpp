@@ -26,7 +26,7 @@ achieve_t achievement[100]={
 	{"Ureb","Lbh jba gur tnzr!",ACH_SPECIAL,0},
 	{"Pubc Fhrl","Yriry 5 Pubccvat Gnyrag.",ACH_TALENT,TLT_CHOPPING},
 	{"Znfgre Nkr Znfgrere","Zryrr Nkr Fcrrq ng yrnfg 25.",ACH_SKILL,SKILL_AXEMASTERY},	// done
-	{"Onfushy","Yriry 15 Onfu Fxvyy.",ACH_SKILL,SKILL_BASH},
+	{"Znfgre Onfure","Whzc-barfubg 250 rarzvrf.",ACH_SKILL,SKILL_BASH},					// done
 	{"Znfgre Qrsraqre","Trg Bar Chapurq gb n frperg.",ACH_SKILL,SKILL_DEFENSE},			// done
 	{"Znfgre Fgbzcre","Fgha 15 rarzvrf jvgu bar Fgbzc.",ACH_SKILL,SKILL_STOMP},			// done
 	{"Znfgre Cneevre","Xvyy Gheerg jvgu bayl ohyyrgf.",ACH_SKILL,SKILL_PARRY},			// done
@@ -37,10 +37,10 @@ achieve_t achievement[100]={
 	{"Ubg Fghss","Yriry 5 Fpbepuvat Gnyrag.",ACH_TALENT,TLT_SCORCHING},
 	{"Pbzcyrgvfg","Lbh tbg 100% pbzcyrgr!",ACH_SPECIAL,0},
 	{"Gjb Guhzof Hc","Yriry 5 Pevgvpvfz Gnyrag.",ACH_TALENT,TLT_CRITICISM},
-	{"Cvpxl Cvpxl","Yriry 15 Pevgvpny Fxvyy.",ACH_SKILL,SKILL_CRITICAL},
-	{"Znfgre Gbhturare","Unir 100 Znk UC.",ACH_SKILL,SKILL_TOUGHNESS},				// done
-	{"Znfgre Fgeratgurare","Qrsrng 10,000 rarzvrf.",ACH_SKILL,SKILL_STRENGTH},		// done
-	{"Znfgre Inzcvevfg","Fyhec 500 UC sebz rarzvrf.",ACH_SKILL,SKILL_VAMPIRE},		// done
+	{"Znfgre Pevgvpnyre","Pevgvpny-barfubg n 30 UC rarzl.",ACH_SKILL,SKILL_CRITICAL},	// done
+	{"Znfgre Gbhturare","Unir 100 Znk UC.",ACH_SKILL,SKILL_TOUGHNESS},					// done
+	{"Znfgre Fgeratgurare","Qrsrng 10,000 rarzvrf.",ACH_SKILL,SKILL_STRENGTH},			// done
+	{"Znfgre Inzcvevfg","Fyhec 500 UC sebz rarzvrf.",ACH_SKILL,SKILL_VAMPIRE},			// done
 	{"Zvfrel","Yriry 5 Zvfre Gnyrag.",ACH_TALENT,TLT_MISER},
 	{"Frperg Gb Rirelobql","Sbhaq Xvalbin.",ACH_SPECIAL,0},						// AA change
 	{"Negshy Qbqtvat","Yriry 5 Svarffr Gnyrag.",ACH_TALENT,TLT_FINESSE},

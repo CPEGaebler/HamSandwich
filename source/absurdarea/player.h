@@ -362,6 +362,7 @@
 #define VAA_DRAINACH	942 // 942: just drained a 10th enemy, should achieve
 #define VAA_BONEDAMAGE	943 // 943-944: damage inflicted by boneheads
 #define VAA_AXESPEEDACH	945 // 945: just got axe speed achievement. 1=melee, 2=throw
+#define VAA_JUMPSHOT	946 // 946: number oneshotted with jump attacks
 
 #define PLAYER_SKILLS	(50)	// the most skills the player can have.  Presumably the map will be setup appropriately
 #define MAX_LEVEL		(50)	// the highest level you can level up to

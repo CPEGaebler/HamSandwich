@@ -165,6 +165,7 @@ void LoonyHitGuy(Guy *me,int n,world_t *world)
 	{
 		dmg+=(int)SpecificSkillVal(1,SKILL_BASH);
 		dmg+=player.var[VAA_BRUTAL];	// AA add brutal damage
+		isJump=1;
 	}
 	if(player.potionType==POT_MUDMILK)
 		dmg+=PotionEffect(player.potionType,player.potionPower);
@@ -240,6 +241,7 @@ void LoonyHitGuy(Guy *me,int n,world_t *world)
 		FireBullet(me->ID,GetGuy((word)(n-1))->x,GetGuy((word)(n-1))->y,0,0,BLT_KABOOM,DamageAmt(10,GOOD));
 	}
 	isCritical=0;
+	isJump=0;
 	x=SkillStunAmount();
 	if(player.axe.magic==EM_SMASHING)
 		x+=5;

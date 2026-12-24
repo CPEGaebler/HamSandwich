@@ -19,6 +19,7 @@
 Guy *goodguy;
 Guy *meleeAttacker;
 byte isCritical=0;
+byte isJump=0;
 
 static std::unique_ptr<Guy[]> guys;
 static int maxGuys;
@@ -2588,6 +2589,15 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 				TalentPoint(TLT_CHOPPING,1);
 			if(formerHP==MonsterHP(type,team) && tag!=255 && (bulletHittingType==BLT_AXE || bulletHittingType==BLT_MINIAXE || meleeAttacker==goodguy))
 				TalentPoint(TLT_SNEAKATTACK,1);	// killed in one hit
+			if(meleeAttacker==goodguy && isCritical && formerHP==MonsterHP(type,team) && formerHP>=30)
+				AchieveNow(13);
+			if(meleeAttacker==goodguy && isJump && formerHP==MonsterHP(type,team))
+			{
+				if(player.var[VAA_JUMPSHOT]<255)
+					player.var[VAA_JUMPSHOT]++;
+				if(player.var[VAA_JUMPSHOT]>=250)
+					AchieveNow(3);
+			}
 			if(meleeAttacker==NULL)
 			{
 				if(bulletHittingType==BLT_PFIREBALL || bulletHittingType==BLT_IGNITER || bulletHittingType==BLT_BURNINATE || bulletHittingType==BLT_BURNFLAME2 || bulletHittingType==BLT_PFIREBALL2)
