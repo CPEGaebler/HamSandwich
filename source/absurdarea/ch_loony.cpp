@@ -792,7 +792,7 @@ void CastSpell(Guy *me)
 			{
 				b=FireBullet(i-1,GetGuy((word)i-1)->x,GetGuy((word)i-1)->y,GetGuy((word)i-1)->z+monsType[GetGuy((word)i-1)->type].height*FIXAMT,0,BLT_DRAINMASTER,(word)(SpecificSkillVal(0,SKILL_DRAIN)*(SpellDamageBoost(SC_DEATH))/100.0f));
 				MakeNormalSound(SND_DRAIN);
-				if(NumBeingDrained()>=10)
+				if(NumBulletsOfType(BLT_DRAINMASTER)>=10)
 					player.var[VAA_DRAINACH]=1;
 			}
 			break;

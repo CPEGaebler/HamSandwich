@@ -2818,13 +2818,13 @@ byte NotBeingDrained(int who)
 	return 1;
 }
 
-byte NumBeingDrained()
+word NumBulletsOfType(byte type)
 {
 	int i;
-	byte d=0;
+	word d=0;
 	for(i=0;i<MAX_BULLETS;i++)
 	{
-		if(bullet[i].type==BLT_DRAINMASTER)
+		if(bullet[i].type==type)
 			d++;
 	}
 	return d;
