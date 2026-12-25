@@ -2407,6 +2407,13 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 		if(dam>=20000)
 			AchieveNow(85);
 	}
+	if(meleeAttacker && meleeAttacker==goodguy && player.var[VAA_WHIRLCOMBO]!=255)
+	{
+		if(player.var[VAA_WHIRLCOMBO]<254)
+			player.var[VAA_WHIRLCOMBO]++;
+		if(player.var[VAA_WHIRLCOMBO]>=50)
+			AchieveNow(51);
+	}
 
 	if(hp<=0)
 	{

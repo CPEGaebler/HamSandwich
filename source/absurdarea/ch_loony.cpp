@@ -1214,6 +1214,8 @@ void LoonyControlCommon(Guy *me,mapTile_t *mapTile,world_t *world)
 		AchieveNow(31);
 		player.var[VAA_SHOCKACH]=0;
 	}
+	if(me->seq!=ANIM_ATTACK)
+		player.var[VAA_WHIRLCOMBO]=255;
 
 	SkillsUpdate();
 
@@ -1396,6 +1398,8 @@ void LoonyControlMe(Guy *me,mapTile_t *mapTile,world_t *world)
 						me->frm=3;
 						me->frmTimer=0;
 						me->frmAdvance=32;
+						if(player.var[VAA_WHIRLCOMBO]==255)
+							player.var[VAA_WHIRLCOMBO]=0;
 						return;
 					}
 				}
