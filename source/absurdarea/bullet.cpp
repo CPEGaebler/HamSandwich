@@ -1527,6 +1527,8 @@ void BulletHitWall(byte y,bullet_t *me,Map *map,world_t *world)
 						if(b)
 							b->canthit=me->canthit;
 					}
+					if(i)
+						ShatterAchieveCheck();
 				}
 				if(player.var[VAR_CLOCKBOT-IT_LOG+IT_DIAMOND])
 				{
@@ -1558,6 +1560,8 @@ void BulletHitWall(byte y,bullet_t *me,Map *map,world_t *world)
 				if(b)
 					b->canthit=me->canthit;
 			}
+			if(i)
+				ShatterAchieveCheck();
 		}
 	}
 	else if(me->type==BLT_MINIAXE && newT==0)
@@ -1573,6 +1577,8 @@ void BulletHitWall(byte y,bullet_t *me,Map *map,world_t *world)
 				if(b)
 					b->canthit=me->canthit;
 			}
+			if(i)
+				ShatterAchieveCheck();
 		}
 	}
 	else if(me->type==BLT_BURNINATE && newT==BLT_KABOOM)
@@ -1790,6 +1796,8 @@ void BulletHitAGuy(bullet_t *me,Map *map,world_t *world)
 				if(b)
 					b->canthit=me->canthit;
 			}
+			if(i)
+				ShatterAchieveCheck();
 		}
 	}
 	else if(me->type==BLT_MINIAXE)
@@ -1809,6 +1817,8 @@ void BulletHitAGuy(bullet_t *me,Map *map,world_t *world)
 				if(b)
 					b->canthit=me->canthit;
 			}
+			if(i)
+				ShatterAchieveCheck();
 		}
 	}
 	else if(me->type==BLT_CLOCKBULLET)
@@ -1824,6 +1834,8 @@ void BulletHitAGuy(bullet_t *me,Map *map,world_t *world)
 				if(b)
 					b->canthit=me->canthit;
 			}
+			if(i)
+				ShatterAchieveCheck();
 		}
 		if(player.var[VAR_CLOCKBOT-IT_LOG+IT_DIAMOND])
 		{
@@ -2845,6 +2857,12 @@ bool ShockOrbCheck(bullet_t* b)
 				return true;
 		}
 	return false;
+}
+
+void ShatterAchieveCheck()
+{
+	if(NumBulletsOfType(BLT_AXESHARD)>=50)
+		AchieveNow(69);
 }
 
 byte EatItem(int x,int y)

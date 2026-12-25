@@ -299,6 +299,7 @@ void LoonyHitGuy(Guy *me,int n,world_t *world)
 			if(b)
 				b->canthit=n;
 		}
+		ShatterAchieveCheck();
 	}
 }
 

@@ -2040,6 +2040,8 @@ byte Guy::GetShot(int dx,int dy,word damage,Map *map,world_t *world)
 			{
 				FireBullet(ID,x,y,z+FIXAMT*20,MGL_random(256),BLT_AXESHARD,bulDef[BLT_AXESHARD].damage);
 			}
+			if(i)
+				ShatterAchieveCheck();
 		}
 		if(player.parka.magic==EM_EXPLOSIVE)
 		{

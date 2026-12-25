@@ -236,6 +236,7 @@ void SmashTrees(int owner,int x,int y,int radius,Map *map);
 byte NotBeingDrained(int who);
 word NumBulletsOfType(byte type);
 bool ShockOrbCheck(bullet_t *b);
+void ShatterAchieveCheck();
 void RenderBullet(bullet_t *me);
 byte EatItem(int x,int y);
 byte NumBulletItem(byte item);

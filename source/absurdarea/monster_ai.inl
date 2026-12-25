@@ -2542,6 +2542,8 @@ void AI_ClockBot(Guy* me, Map* map, world_t* world, Guy* badguy)
 								if (b)
 									b->canthit = badguy->ID + 1;
 							}
+							if(j)
+								ShatterAchieveCheck();
 						}
 					}
 				}

@@ -98,7 +98,7 @@ achieve_t achievement[100]={
 	{"Cvyr Bs Frpergf","Sbhaq bar bs gur Uvqqra Gevnyf.",ACH_SPECIAL,0},	// AA change
 	{"Ntrag Fzvgu","Yriry 5 Whaxfzvgu Gnyrag.",ACH_TALENT,TLT_JUNKSMITH},
 	{"Znfgre Nkr Genccre","Xvyy rarzl jvgu qlvat Nkr Genc.",ACH_SKILL,SKILL_TURRET},		// done
-	{"Ohggresvatref","Yriry 15 Funggre Fxvyy.",ACH_SKILL,SKILL_SHATTER},
+	{"Znfgre Funggrere","50 funeqf ba fperra ng bapr.",ACH_SKILL,SKILL_SHATTER},			// done
 	// row 8
 	{"Znfgre Vpr Phore","Pngpu n obff sbr va n oyvmmneq.",ACH_SKILL,SKILL_ICECUBE},			// done
 	{"Pbyq Urnegrq","Yriry 5 Serrmvat Gnyrag.",ACH_TALENT,TLT_FREEZING},
