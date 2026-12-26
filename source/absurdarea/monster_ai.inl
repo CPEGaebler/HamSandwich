@@ -1249,7 +1249,9 @@ void AI_Toasty(Guy* me, Map* map, world_t* world, Guy* badguy)
 		{
 			f = AngleFrom(me->x, me->y, badguy->x, badguy->y);
 			MakeSound(SND_FIRESHOOT, me->x, me->y, SND_CUTOFF | SND_RANDOM, 100);
-			FireBullet(goodguy->ID, me->x, me->y, FIXAMT * 20, f, BLT_PFIREBALL, (word)((float)monsType[me->type].damage * SpellDamageBoost(SC_FIRE) / 100.0f) + DamageAmt(3 * (player.amulet.magic == EM_SUMMONERS), GOOD));
+			bullet_t *b=FireBullet(goodguy->ID, me->x, me->y, FIXAMT * 20, f, BLT_PFIREBALL, (word)((float)monsType[me->type].damage * SpellDamageBoost(SC_FIRE) / 100.0f) + DamageAmt(3 * (player.amulet.magic == EM_SUMMONERS), GOOD));
+			if(b)
+				b->pierces=1;
 			me->reload = 30 * 3 - 20 + MGL_random(21);
 		}
 	}

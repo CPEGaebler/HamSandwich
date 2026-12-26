@@ -2414,6 +2414,8 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 		if(player.var[VAA_WHIRLCOMBO]>=50)
 			AchieveNow(51);
 	}
+	if(team==EVIL && (meleeAttacker || !isToasty))
+		player.var[VAA_TOASTYCOMBO]=0;
 
 	if(hp<=0)
 	{
@@ -2685,6 +2687,13 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 						player.var[VAA_AIRSTRIKE]++;
 					if(player.var[VAA_AIRSTRIKE]>=20)
 						AchieveNow(48);
+				}
+				if (team==EVIL && isToasty)
+				{
+					if(player.var[VAA_TOASTYCOMBO]<255)
+						player.var[VAA_TOASTYCOMBO]++;
+					if(player.var[VAA_TOASTYCOMBO]>=30)
+						AchieveNow(40);
 				}
 			}
 			else if(meleeAttacker->type==MONS_GHOST || meleeAttacker->type==MONS_BONEHEAD || (meleeAttacker->type==MONS_MOUSE4 && meleeAttacker->mindControl==0))
@@ -5014,7 +5023,9 @@ void ToastyBoom(void)
 		if(guys[i].type==MONS_TOASTY)
 		{
 			MakeSound(SND_BOOM,guys[i].x,guys[i].y,SND_CUTOFF|SND_RANDOM,500);
-			FireBullet(goodguy->ID,guys[i].x,guys[i].y,0,0,BLT_SMALLBOOM,(word)(SpecificSkillVal(1,SKILL_TOASTIES)*SpellDamageBoost(SC_FIRE)/100.0f));
+			bullet_t *b=FireBullet(goodguy->ID,guys[i].x,guys[i].y,0,0,BLT_SMALLBOOM,(word)(SpecificSkillVal(1,SKILL_TOASTIES)*SpellDamageBoost(SC_FIRE)/100.0f));
+			if(b)
+				b->pierces=1;
 			guys[i].type=MONS_NONE;
 			return;
 		}

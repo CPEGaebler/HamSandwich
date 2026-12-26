@@ -368,6 +368,7 @@
 #define VAA_AIRSTRIKE	949 // 949: kills in a single airstrike
 #define VAA_WHIRLCOMBO	950 // 950: number of hits in a whirl chain, 255 when not whirling
 #define VAA_BRAMBLESTUN	951 // 951-952: number of enemy attacks interrupted by Brambles
+#define VAA_TOASTYCOMBO	953 // 953: number killed with just toasties
 
 #define PLAYER_SKILLS	(50)	// the most skills the player can have.  Presumably the map will be setup appropriately
 #define MAX_LEVEL		(50)	// the highest level you can level up to

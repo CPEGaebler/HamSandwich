@@ -17,6 +17,7 @@ byte bulControl;
 byte bulletHittingType;
 int bulletHittingOwner;
 byte kaboomType;
+bool isToasty;
 
 bulletDef_t bulDef[BLT_TYPES]={
 	// 0 - none
@@ -1348,6 +1349,7 @@ void InitBullets(void)
 	bulletHittingType = 0;	// AA fixes
 	bulletHittingOwner = 0;
 	kaboomType = 0;
+	isToasty = 0;
 }
 
 void ExitBullets(void)
@@ -1925,6 +1927,8 @@ void HitBadguys(bullet_t *me,Map *map,world_t *world)
 		kaboomType=me->pierces;
 	if(me->type==BLT_AXEBOOM)
 		player.var[VAA_AIRSTRIKE]=0;
+	if((me->type==BLT_PFIREBALL || me->type==BLT_SMALLBOOM) && me->pierces)
+		isToasty=true;
 
 	start=0;
 	while(1)
@@ -2447,6 +2451,7 @@ void UpdateBullet(bullet_t *me,Map *map,world_t *world)
 	else
 		HitBadguys(me,map,world);
 	kaboomType=0;
+	isToasty=false;
 }
 
 void RenderBullet(bullet_t *me)

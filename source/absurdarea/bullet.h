@@ -215,6 +215,7 @@ extern bulletDef_t bulDef[BLT_TYPES];
 extern byte bulletHittingType;
 extern int bulletHittingOwner;	// AA add
 extern byte kaboomType;			// AA add; 1 is explosivo, 2 is burninate, 0 otherwise
+extern bool isToasty;
 
 void InitBullets(void);
 void ExitBullets(void);
