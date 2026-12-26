@@ -2619,6 +2619,10 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 					TalentPoint(TLT_TOSSING,1);
 					if((abs(x-goodguy->x)>FIXAMT*480 || abs(y-goodguy->y)>FIXAMT*360) && SpecificSkillLevel(SKILL_HOMING)>0)
 						AchieveNow(57);
+					if(!opt.achieve[49] && bulletHittingType!=BLT_AXEBOOM && RangeToTarget(this,goodguy)<512*FIXAMT &&
+							SpecificSkillLevel(SKILL_RICOCHET)>0 &&
+							!curMap->CheckLOS(mapx, mapy, 25, goodguy->mapx, goodguy->mapy))
+						AchieveNow(49);
 				}
 				if(bulletHittingType==BLT_DRAINMASTER || bulletHittingType==BLT_STONESPIKE || bulletHittingType==BLT_CRYO ||
 					bulletHittingType==BLT_IGNITER || bulletHittingType==BLT_SMALLBOOM || bulletHittingType==BLT_PFIREBALL ||

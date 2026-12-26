@@ -76,7 +76,7 @@ achieve_t achievement[100]={
 	{"Fcel Thl","Yriry 5 Ivinpvgl Gnyrag.",ACH_TALENT,TLT_VIVACITY},
 	{"Znfgre Raqhere","Qvrq 100 gvzrf.",ACH_SKILL,SKILL_ENDURANCE},						// done
 	{"Znfgre Nve Fgevxre","20 xvyyf jvgu bar Nve Fgevxr.",ACH_SKILL,SKILL_AIRSTRIKE},	// done
-	{"Gevpx Fubbgre","Yriry 15 Evpbpurg Fxvyy.",ACH_SKILL,SKILL_RICOCHET},
+	{"Znfgre Evpbpurgre","Xvyy na rarzl nebhaq n pbeare.",ACH_SKILL,SKILL_RICOCHET},	// done
 	// row 6
 	{"Znfgre Urng Fuvryqre","Zryg 100 zryrr nggnpxref.",ACH_SKILL,SKILL_HEATSHIELD},		// done
 	{"Znfgre Juveyre","Trg 50 uvgf va n Juvey punva.",ACH_SKILL,SKILL_WHIRL},				// done
