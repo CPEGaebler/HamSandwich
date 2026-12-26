@@ -61,7 +61,7 @@ upgrade_t upgrades[MAX_UPGRADES]={
 		2,
 		{5,255},
 		{"  (Skill) Bash: Jump attacks deal extra damage, knockback",
-		 "  (Skill) Strength: Melee attacks deal extra damage",
+		 "  (Skill) Strength: Axe attacks deal extra damage",
 		 "",
 		 ""}
 	},
@@ -187,7 +187,7 @@ upgrade_t upgrades[MAX_UPGRADES]={
 		1,
 		{255,255},
 		{" (Spell) Lifeberries: Bushes spray healing berries",
-		 " (Spell) Ignite: Enemies have reduce armor, drop flames",
+		 " (Spell) Ignite: Enemies have reduced armor, drop flames",
 		 "(Talent) Green Thumb: Casting Nature spells recovers HP",
 		 "(Talent) Combustion: Flames damage enemies more often"}
 	},
@@ -214,7 +214,7 @@ upgrade_t upgrades[MAX_UPGRADES]={
 		4,
 		{22,27},
 		{" (Spell) Berserk: Move at double speed, limitless stamina",
-		 " (Spell) Heat Shield: Hurt attackers, burn shots, cheap Fire",
+		 " (Spell) Heat Shield: Hurt attackers, melt shots, cheap Fire",
 		 "(Talent) Scorching: Casting Fire spells sprays fireballs",
 		 ""}
 	},
