@@ -717,13 +717,13 @@ void JunksmithItem(bool makeItem)
 	}
 	if(makeItem)
 		TalentPoint(TLT_JUNKSMITH,2); // AA double junk XP
-	srand((dword)seed);
+	MGL_srand(seed);
 	type=0;
 	while(type<IT_AXE || type>IT_GOLDENPARKA)
 	{
 		EquipCreateItem((byte)lvl,&type,&val1,&val2);
 	}
-	srand(timeGetTime()); // AA moved here
+	SeedRNG(); // AA moved here
 	if((type==IT_MAGICAXE || type==IT_MAGICPARKA || type==IT_MAGICAMULET) && player.talentLevel[TLT_JUNKSMITH]<4)
 	{
 		if (makeItem)
