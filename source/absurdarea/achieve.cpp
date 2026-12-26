@@ -117,7 +117,7 @@ achieve_t achievement[100]={
 	{"Znfgre Cbvfbare","Xvyy n cbvfba sbr jvgu cbvfba.",ACH_SKILL,SKILL_POISON},		// done
 	{"Znfgre Cynthre","Yrnq n ubeqr bs 30 Cynthr Engf.",ACH_SKILL,SKILL_PLAGUE},		// done
 	{"Znfgre Obar Obzore","Obarurnqf qrnyg 20,000 qnzntr.",ACH_SKILL,SKILL_BONEBOMB},	// done
-	{"Oevne Cngpu","Yriry 15 Oenzoyrf Fxvyy.",ACH_SKILL,SKILL_BRAMBLES},
+	{"Znfgre Oenzoyre","Oenzoyr vagreehcg 500 nggnpxf.",ACH_SKILL,SKILL_BRAMBLES},		// done
 	{"Co -> Nh","Yriry 5 Nypurzl Gnyrag.",ACH_TALENT,TLT_ALCHEMY},
 	{"Funatev-Yn","Erfrg Fxvyyf jvgu 100 Cbvagf.",ACH_SPECIAL,0},		// AA change
 	{"Fgebatnez","Yriry 5 Gbffvat Gnyrag.",ACH_TALENT,TLT_TOSSING},

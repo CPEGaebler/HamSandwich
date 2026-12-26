@@ -2024,8 +2024,19 @@ void HitBadguys(bullet_t *me,Map *map,world_t *world)
 					}
 					if(me->type==BLT_BRAMBLE2)
 					{
+						bool brambach=GetGuy(i-1)->stun==0 && GetGuy((word)(i-1))->seq!=ANIM_IDLE &&
+							GetGuy((word)(i-1))->seq!=ANIM_MOVE && GetGuy((word)(i-1))->seq!=ANIM_DIE;
 						GetGuy(i-1)->GetPoisoned(30);
 						GetGuy(i-1)->GetStunned(1);
+						if(brambach && GetGuy(i-1)->stun!=0)
+						{
+							word bramb=RetrieveWordFromVars(VAA_BRAMBLESTUN);
+							if(bramb<=65535)
+								bramb++;
+							StoreWordInVars(VAA_BRAMBLESTUN,bramb);
+							if(bramb>=500)
+								AchieveNow(86);
+						}
 					}
 				}
 				if(me->type==BLT_IGNITER)
