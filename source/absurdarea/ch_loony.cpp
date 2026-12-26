@@ -1222,6 +1222,12 @@ void LoonyControlCommon(Guy *me,mapTile_t *mapTile,world_t *world)
 		if (!player.var[VAA_TRIPLETIMER])
 			player.var[VAA_TRIPLECOMBO]=0;
 	}
+	if(player.var[VAA_STATICTIMER])
+	{
+		player.var[VAA_STATICTIMER]--;
+		if (!player.var[VAA_STATICTIMER])
+			player.var[VAA_STATICCOMBO]=0;
+	}
 
 	SkillsUpdate();
 

@@ -64,12 +64,12 @@ achieve_t achievement[100]={
 	{"Znfgre Genpxre","Svaq nyy 10 Obxobxf.",ACH_SKILL,SKILL_TRACKING},				// done
 	{"Fvzcyl Onananf","Sbhaq gur Zbaxrl Tebggb.",ACH_SPECIAL,0},	// AA change
 	{"Ihygher","Yriry 5 Fpniratvat Gnyrag.",ACH_TALENT,TLT_SCAVENGING},
-	{"Znfgre Synzre","30 synzr qnzntr va bar frpbaq.",ACH_SKILL,SKILL_FLAME},		// done
+	{"Znfgre Synzre","30 synzr uvgf va bar frpbaq.",ACH_SKILL,SKILL_FLAME},			// done
 	{"Znfgre Yhpxre","Fryy be oernx 100 zntvp vgrzf.",ACH_SKILL,SKILL_LUCK},		// done
 	// row 5
 	{"Znfgre Gbnfgvre","30 xvyyf jvgu bayl Gbnfgvrf.",ACH_SKILL,SKILL_TOASTIES},		// done
 	{"Znfgre Tnyre","Oybj njnl 200 rarzl ohyyrgf.",ACH_SKILL,SKILL_GALE},				// done
-	{"Juvgr Abvfr","Yriry 15 Fgngvp Fxvyy.",ACH_SKILL,SKILL_STATIC},
+	{"Znfgre Fgngvpxre","50 Fgngvp uvgf va bar frpbaq.",ACH_SKILL,SKILL_STATIC},		// done
 	{"Cbyvgvpny Nfcvengvbaf","Yriry 5 Jvaqont Gnyrag.",ACH_TALENT,TLT_WINDBAG},
 	{"Gur Fhcre Frperg","Sbhaq gur Obbz Cnexn!",ACH_SPECIAL,0},	// AA change
 	{"Cvabppuvb","Sbhaq gur Chccrg Vfynaq.",ACH_SPECIAL,0},			// AA change

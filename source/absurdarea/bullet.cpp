@@ -2420,6 +2420,12 @@ void UpdateBullet(bullet_t *me,Map *map,world_t *world)
 						GetGuy(t-1)->GetShotReal(0,0,ShockDmg(staticSkill,GOOD),map,world);
 						TalentPoint(TLT_ELECTROCUTION,staticSkill);
 						LightningBolt(me->x,me->y-me->z,GetGuy(t-1)->x,GetGuy(t-1)->y-FIXAMT*20);
+						if(!player.var[VAA_STATICTIMER])
+							player.var[VAA_STATICTIMER]=30;
+						if(player.var[VAA_STATICCOMBO]<255)
+							player.var[VAA_STATICCOMBO]++;
+						if(player.var[VAA_STATICCOMBO]>=50)
+							AchieveNow(42);
 					}
 				}
 			}

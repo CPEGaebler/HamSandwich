@@ -371,6 +371,8 @@
 #define VAA_TOASTYCOMBO	953 // 953: number killed with just toasties
 #define VAA_TRIPLETIMER	954 // 954: timer for triple combo
 #define VAA_TRIPLECOMBO 955 // 955: number of miniaxe hits this second
+#define VAA_STATICTIMER 956 // 956: timer for static combo
+#define VAA_STATICCOMBO 957 // 957: number of static hits this second
 
 #define PLAYER_SKILLS	(50)	// the most skills the player can have.  Presumably the map will be setup appropriately
 #define MAX_LEVEL		(50)	// the highest level you can level up to
