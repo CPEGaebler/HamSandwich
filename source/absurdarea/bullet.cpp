@@ -1978,9 +1978,14 @@ void HitBadguys(bullet_t *me,Map *map,world_t *world)
 					LoonyHitGuyThrow(1.0f,bulDef[me->type].damage,goodguy,i,world);
 				else
 					LoonyHitGuyThrow(SpecificSkillVal(0,SKILL_TRIPLE),bulDef[me->type].damage,goodguy,i,world);
-				if(me->pierces>0)
+
+				byte piercecap = me->type==BLT_AXE ? (byte)SpecificSkillVal(0, SKILL_PIERCE) :
+									(byte)(SpecificSkillVal(0,SKILL_PIERCE)*SpecificSkillVal(0,SKILL_TRIPLE));
+				if(me->pierces<piercecap)
 				{
-					me->pierces--;
+					me->pierces++;
+					if(me->pierces>=10)
+						AchieveNow(59);
 					bulDef[me->type].hitEffect=BH_NONE;
 					me->canthit=i;
 				}
@@ -2564,13 +2569,12 @@ void FireMe(bullet_t *me,int x,int y,int z,int owner,byte facing,byte type,word 
 	if(me->type==BLT_AXE)
 	{
 		me->bounces=(byte)SpecificSkillVal(0,SKILL_RICOCHET);
-		me->pierces=(byte)SpecificSkillVal(0,SKILL_PIERCE);
 	}
 	else if(me->type==BLT_MINIAXE)
 	{
 		me->bounces=(byte)(SpecificSkillVal(0,SKILL_RICOCHET)*SpecificSkillVal(0,SKILL_TRIPLE));
-		me->pierces=(byte)(SpecificSkillVal(0,SKILL_PIERCE)*SpecificSkillVal(0,SKILL_TRIPLE));
 	}
+	me->pierces=0;
 	me->damage=damage;
 	me->x=x;
 	me->y=y;

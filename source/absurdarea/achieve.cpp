@@ -87,7 +87,7 @@ achieve_t achievement[100]={
 	{"Ebqragvn","Yriry 5 Cnpxeng Gnyrag.",ACH_TALENT,TLT_PACKRAT},
 	{"Znfgre Ubzre","Xvyy n qvfgnag sbr jvgu Ubzvat.",ACH_SKILL,SKILL_HOMING},				// done
 	{"Guerr Gvzrf N Ybbal","Yriry 15 Gevcyr Fxvyy.",ACH_SKILL,SKILL_TRIPLE},
-	{"Onjql Cvrepvatf","Yriry 15 Cvrepvat Fxvyy.",ACH_SKILL,SKILL_PIERCE},
+	{"Znfgre Cvrepre","Uvg 10 rarzvrf jvgu bar nkr.",ACH_SKILL,SKILL_PIERCE},				// done
 	// row 7
 	{"Znfgre Pelbmbvqre","Xvyy 200 sbrf jvgu Pelbmbvqf.",ACH_SKILL,SKILL_CRYOZOID},			// done
 	{"Znfgre Pbyq Jnire","Uvg 20 sbrf jvgu bar Pbyq Jnir.",ACH_SKILL,SKILL_COLDWAVE},		// done
