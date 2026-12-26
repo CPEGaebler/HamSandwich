@@ -651,7 +651,8 @@ static uint32_t seed;
 // "what is a linear congruential generator"
 static int JunksmithRandom(int max)
 {
-	seed=seed * 214013L + 2531011L;
+	//seed=seed * 214013L + 2531011L;
+	seed=seed * 1664525L + 1013904223L;
 	return ((seed>>16) & 0x7fff) % max;
 }
 
