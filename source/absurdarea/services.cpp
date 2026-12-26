@@ -643,12 +643,24 @@ byte AddJunk(byte type)
 	return 0;
 }
 
+static uint32_t seed;
+
+// Simple linear congruential generator with RAND_MAX=32767
+// Based on the original MSVC version used in retail Loonyland 2
+// But I changed the seed to be different, ripped off Google when I searched
+// "what is a linear congruential generator"
+static int JunksmithRandom(int max)
+{
+	seed=seed * 214013L + 2531011L;
+	return ((seed>>16) & 0x7fff) % max;
+}
+
 void JunksmithItem(bool makeItem = true);	// AA add; if you pass False, it will update the Greaser text instead
 
 void JunksmithItem(bool makeItem)
 {
-	int seed,lvl,i,c;
-	word seedVal[]={
+	int lvl,i,c;
+	static const word seedVal[]={
 		1,	// log
 		2,	// gear
 		4,	// can
@@ -656,16 +668,16 @@ void JunksmithItem(bool makeItem)
 		16,	// sock
 		32,	// ice cube
 		64, // seed
-		128, // junk2
-		256, // junk3
-		512, // junk4
+		128, // stone
+		256, // ectoplasm
+		512, // claw
 		1024, // silver
 		2048, // gold
 		4096, // ruby
 		8192, // emerald
 		16384, // diamond
 	};
-	byte lvlVal[]={
+	static const byte lvlVal[]={
 		1,	// log
 		1,	// gear
 		1,	// can
@@ -717,13 +729,12 @@ void JunksmithItem(bool makeItem)
 	}
 	if(makeItem)
 		TalentPoint(TLT_JUNKSMITH,2); // AA double junk XP
-	MGL_srand(seed);
+	seed = seed & 0xffffffff; // Begin use of seeded randomness
 	type=0;
 	while(type<IT_AXE || type>IT_GOLDENPARKA)
 	{
-		EquipCreateItem((byte)lvl,&type,&val1,&val2);
+		EquipCreateItem((byte)lvl,&type,&val1,&val2,JunksmithRandom);
 	}
-	SeedRNG(); // AA moved here
 	if((type==IT_MAGICAXE || type==IT_MAGICPARKA || type==IT_MAGICAMULET) && player.talentLevel[TLT_JUNKSMITH]<4)
 	{
 		if (makeItem)
@@ -769,6 +780,7 @@ void JunksmithItem(bool makeItem)
 			}
 		}
 	}
+	// End use of seeded randomness.
 	if (!makeItem)
 	{
 		// copied from EquipAdd

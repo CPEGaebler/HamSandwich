@@ -290,11 +290,11 @@ void DescribeGlasses(int x,int y)
 	}
 }
 
-void GuyDropLens(byte level, byte *type, unaligned_int *val1, unaligned_int *val2)
+void GuyDropLens(byte level, byte *type, unaligned_int *val1, unaligned_int *val2, int (*rng)(int))
 {
 	int i;
 	int total,chose;
-	int odds[13]={	// adds up to 1000%
+	static int odds[13]={	// adds up to 1000%
 		180,
 		167,
 		150,
@@ -309,25 +309,50 @@ void GuyDropLens(byte level, byte *type, unaligned_int *val1, unaligned_int *val
 		6,
 		2,
 	};
+	static bool isGlaucomaLoaded=false;
 	if (ModifierOn(MOD_GLAUCOMA))	// AA, adds up to 999 - 1/1000 fallthrough to artbit!
 	{
-		odds[0]=154;
-		odds[1]=145;
-		odds[2]=132;
-		odds[3]=125;
-		odds[4]=110;
-		odds[5]=95;
-		odds[6]=64;
-		odds[7]=41;
-		odds[8]=34;
-		odds[9]=30;
-		odds[10]=26;
-		odds[11]=23;
-		odds[12]=20;
+		if(!isGlaucomaLoaded)
+		{
+			odds[0]=154;
+			odds[1]=145;
+			odds[2]=132;
+			odds[3]=125;
+			odds[4]=110;
+			odds[5]=95;
+			odds[6]=64;
+			odds[7]=41;
+			odds[8]=34;
+			odds[9]=30;
+			odds[10]=26;
+			odds[11]=23;
+			odds[12]=20;
+			isGlaucomaLoaded=true;
+		}
+	}
+	else
+	{
+		if (isGlaucomaLoaded)
+		{
+			odds[0]=180;
+			odds[1]=167;
+			odds[2]=150;
+			odds[3]=140;
+			odds[4]=120;
+			odds[5]=100;
+			odds[6]=60;
+			odds[7]=30;
+			odds[8]=20;
+			odds[9]=15;
+			odds[10]=10;
+			odds[11]=6;
+			odds[12]=2;
+			isGlaucomaLoaded=false;
+		}
 	}
 	// decide which lens
 	total=0;
-	chose=MGL_random(1000);
+	chose=rng(1000);
 	for(i=0;i<13;i++)
 	{
 		total+=odds[i];
