@@ -369,6 +369,8 @@
 #define VAA_WHIRLCOMBO	950 // 950: number of hits in a whirl chain, 255 when not whirling
 #define VAA_BRAMBLESTUN	951 // 951-952: number of enemy attacks interrupted by Brambles
 #define VAA_TOASTYCOMBO	953 // 953: number killed with just toasties
+#define VAA_TRIPLETIMER	954 // 954: timer for triple combo
+#define VAA_TRIPLECOMBO 955 // 955: number of miniaxe hits this second
 
 #define PLAYER_SKILLS	(50)	// the most skills the player can have.  Presumably the map will be setup appropriately
 #define MAX_LEVEL		(50)	// the highest level you can level up to

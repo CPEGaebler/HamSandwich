@@ -1977,7 +1977,15 @@ void HitBadguys(bullet_t *me,Map *map,world_t *world)
 				if(me->type==BLT_AXE)
 					LoonyHitGuyThrow(1.0f,bulDef[me->type].damage,goodguy,i,world);
 				else
+				{
 					LoonyHitGuyThrow(SpecificSkillVal(0,SKILL_TRIPLE),bulDef[me->type].damage,goodguy,i,world);
+					if(!player.var[VAA_TRIPLETIMER])
+						player.var[VAA_TRIPLETIMER]=30;
+					if(player.var[VAA_TRIPLECOMBO]<255)
+						player.var[VAA_TRIPLECOMBO]++;
+					if(player.var[VAA_TRIPLECOMBO]>=30)
+						AchieveNow(58);
+				}
 
 				byte piercecap = me->type==BLT_AXE ? (byte)SpecificSkillVal(0, SKILL_PIERCE) :
 									(byte)(SpecificSkillVal(0,SKILL_PIERCE)*SpecificSkillVal(0,SKILL_TRIPLE));

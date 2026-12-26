@@ -1216,6 +1216,12 @@ void LoonyControlCommon(Guy *me,mapTile_t *mapTile,world_t *world)
 	}
 	if(me->seq!=ANIM_ATTACK)
 		player.var[VAA_WHIRLCOMBO]=255;
+	if(player.var[VAA_TRIPLETIMER])
+	{
+		player.var[VAA_TRIPLETIMER]--;
+		if (!player.var[VAA_TRIPLETIMER])
+			player.var[VAA_TRIPLECOMBO]=0;
+	}
 
 	SkillsUpdate();
 
