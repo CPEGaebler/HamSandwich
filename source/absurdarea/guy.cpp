@@ -2613,7 +2613,11 @@ void Guy::GetShotReal(int dx,int dy,word damage,Map *map,world_t *world)
 					TalentPoint(TLT_SCORCHING,damage);
 				if(bulletHittingType==BLT_AXE || bulletHittingType==BLT_MINIAXE || bulletHittingType==BLT_AXEBOOM ||
 					bulletHittingType==BLT_AXESHARD)	// killed them with the throwing axe
+				{
 					TalentPoint(TLT_TOSSING,1);
+					if((abs(x-goodguy->x)>FIXAMT*480 || abs(y-goodguy->y)>FIXAMT*360) && SpecificSkillLevel(SKILL_HOMING)>0)
+						AchieveNow(57);
+				}
 				if(bulletHittingType==BLT_DRAINMASTER || bulletHittingType==BLT_STONESPIKE || bulletHittingType==BLT_CRYO ||
 					bulletHittingType==BLT_IGNITER || bulletHittingType==BLT_SMALLBOOM || bulletHittingType==BLT_PFIREBALL ||
 					bulletHittingType==BLT_SKELSHOT || bulletHittingType==BLT_BURNINATE || bulletHittingType==BLT_BURNFLAME2 ||

@@ -85,7 +85,7 @@ achieve_t achievement[100]={
 	{"Onqtre Onqtre Onqtre","Sbhaq gur Obqmun Arfg.",ACH_SPECIAL,0},			// AA change
 	{"Wnpx Bs Nyy Genqrf","Chepunfrq nyy 30 Hctenqrf!",ACH_SPECIAL,0},	// AA change
 	{"Ebqragvn","Yriry 5 Cnpxeng Gnyrag.",ACH_TALENT,TLT_PACKRAT},
-	{"Fgbby Cvtrba","Yriry 15 Ubzvat Fxvyy.",ACH_SKILL,SKILL_HOMING},
+	{"Znfgre Ubzre","Xvyy n qvfgnag sbr jvgu Ubzvat.",ACH_SKILL,SKILL_HOMING},				// done
 	{"Guerr Gvzrf N Ybbal","Yriry 15 Gevcyr Fxvyy.",ACH_SKILL,SKILL_TRIPLE},
 	{"Onjql Cvrepvatf","Yriry 15 Cvrepvat Fxvyy.",ACH_SKILL,SKILL_PIERCE},
 	// row 7
