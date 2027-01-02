@@ -2999,7 +2999,7 @@ void AI_Stonewall(Guy* me, Map* map, world_t* world, Guy* goodguy)
 	BasicAI(me, SND_STONEOUCH, SND_STONEDIE, map, world, goodguy);
 
 	// firewall heatshield
-	if (me->type == MONS_FIREWALL)
+	if (me->type == MONS_FIREWALL && me->hp>0)
 	{
 		if (me->mind3 == 0)
 		{
